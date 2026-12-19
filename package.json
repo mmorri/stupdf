@@ -21,7 +21,7 @@
     "electron"
   ],
   "author": "PDF Editor",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@types/node": "^20.11.0",
     "@types/react": "^18.2.48",
